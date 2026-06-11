@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Point Blanks — Original Humor, Premium Prints</title>
+<meta name="description" content="Bold, sarcastic statement tees and hoodies for people with zero filter. Original humor, premium prints, built for reactions.">
+<link rel="icon" href="assets/img/logo.png" type="image/png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: '#FEFAEE',
+          'cream-dark': '#F5EEDD',
+          sand: '#EAE0CB',
+          sage: '#DFECDC',
+          'sage-dark': '#C7DEC3',
+          ink: '#161513',
+        },
+        fontFamily: {
+          display: ['"Archivo Black"', 'Inter', 'sans-serif'],
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[100] focus:top-3 focus:left-3 focus:bg-ink focus:text-cream focus:px-4 focus:py-2 focus:rounded-full">Skip to content</a>
+
+<!-- Announcement bar -->
+<div class="bg-ink text-cream grain">
+  <div class="overflow-hidden">
+    <div class="marquee-track text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] py-2.5">
+      <span class="px-6 whitespace-nowrap">Free shipping on orders over $85</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">New drops every friday</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">Returns are easy, regret is forever</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">Free shipping on orders over $85</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">New drops every friday</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">Returns are easy, regret is forever</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-ink/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+    <!-- Mobile menu button -->
+    <button id="menuBtn" class="lg:hidden flex items-center justify-center w-10 h-10 -ml-2 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" class="hidden"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+
+    <!-- Desktop left nav -->
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-bold uppercase tracking-wide flex-1">
+      <a data-nav href="shop.html" class="text-ink/70 hover:text-ink transition-colors link-underline">Shop All</a>
+      <a data-nav href="shop.html#bestsellers" class="text-ink/70 hover:text-ink transition-colors link-underline">Best Sellers</a>
+      <a data-nav href="about.html" class="text-ink/70 hover:text-ink transition-colors link-underline">About</a>
+    </nav>
+
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center justify-center" aria-label="Point Blanks home">
+      <img src="assets/img/logo.png" alt="Point Blanks" class="h-12 sm:h-14 w-auto">
+    </a>
+
+    <!-- Right icons -->
+    <div class="flex items-center justify-end gap-4 sm:gap-5 flex-1">
+      <button class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <button class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Account">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+      </button>
+      <button class="relative flex items-center justify-center w-10 h-10 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Cart, 0 items">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="mobile-menu lg:hidden hidden border-t border-ink/10 bg-cream">
+    <nav class="flex flex-col px-4 py-4 text-sm font-bold uppercase tracking-wide">
+      <a data-nav href="shop.html" class="py-3 border-b border-ink/5 text-ink/70 hover:text-ink">Shop All</a>
+      <a data-nav href="shop.html#bestsellers" class="py-3 border-b border-ink/5 text-ink/70 hover:text-ink">Best Sellers</a>
+      <a data-nav href="about.html" class="py-3 text-ink/70 hover:text-ink">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+
+      <div class="lg:col-span-5 relative z-10">
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-ink/50 mb-4">Proudly designed &amp; printed in the USA</p>
+        <h1 class="font-display uppercase text-[2.75rem] leading-[0.98] sm:text-6xl sm:leading-[0.95] lg:text-7xl tracking-tight">
+          Original humor.<br>
+          Premium prints.<br>
+          Built for reactions.
+        </h1>
+        <p class="mt-6 text-base sm:text-lg text-ink/70 max-w-md leading-relaxed">
+          Bold statement tees and hoodies for the people who say what everyone's thinking — out loud, at full volume, with zero filter.
+        </p>
+
+        <ul class="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
+          <li class="flex items-center gap-2">
+            <span class="flex items-center justify-center w-5 h-5 rounded-full bg-sage text-ink shrink-0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            Viral designs
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="flex items-center justify-center w-5 h-5 rounded-full bg-sage text-ink shrink-0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            New drops weekly
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="flex items-center justify-center w-5 h-5 rounded-full bg-sage text-ink shrink-0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            Free shipping $85+
+          </li>
+        </ul>
+
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a href="shop.html" class="inline-flex items-center justify-center rounded-full bg-ink text-cream font-bold uppercase tracking-wide text-sm px-8 py-4 shadow-pop hover:shadow-pop-lg hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-300">
+            Shop the drop
+          </a>
+          <a href="about.html" class="inline-flex items-center justify-center rounded-full border-2 border-ink text-ink font-bold uppercase tracking-wide text-sm px-8 py-4 hover:bg-ink hover:text-cream transition-colors duration-300">
+            Read our story
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 relative">
+        <!-- soft backdrop blob -->
+        <div class="absolute inset-0 -z-10 flex items-center justify-center">
+          <div class="w-[110%] h-[110%] rounded-[3rem] bg-sage/60 blur-2xl"></div>
+        </div>
+        <div id="heroGrid" class="grid grid-cols-2 gap-4 sm:gap-6 max-w-xl mx-auto py-4">
+          <!-- product cards injected by JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Best sellers -->
+  <section id="bestsellers" class="relative isolate overflow-hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="relative z-10 text-center max-w-2xl mx-auto mb-12">
+      <h2 class="font-display uppercase text-3xl sm:text-4xl lg:text-5xl tracking-tight">🔥 Favorites of the month 🔥</h2>
+      <p class="mt-4 text-ink/60">The shirts people screenshot, send to the group chat, and then buy at 2am. Rated and reviewed by real customers daily.</p>
+    </div>
+
+    <div id="bestSellersGrid" class="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+      <!-- product cards injected by JS -->
+    </div>
+
+    <div class="relative z-10 mt-12 flex justify-center">
+      <a href="shop.html" class="inline-flex items-center justify-center rounded-full border-2 border-ink text-ink font-bold uppercase tracking-wide text-sm px-8 py-4 hover:bg-ink hover:text-cream transition-colors duration-300">
+        Shop best sellers
+      </a>
+    </div>
+  </section>
+
+  <!-- Trust badges -->
+  <section class="relative isolate overflow-hidden border-y border-ink/10">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid sm:grid-cols-3 gap-10">
+      <div class="flex items-start gap-4">
+        <span class="flex items-center justify-center w-12 h-12 rounded-full bg-sage shrink-0 text-ink">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.5"/><circle cx="17.5" cy="17" r="1.5"/></svg>
+        </span>
+        <div>
+          <h3 class="font-display text-base uppercase tracking-tight">Fast &amp; free shipping</h3>
+          <p class="mt-1 text-sm text-ink/60">Free shipping on all U.S. orders over $85. We pack it, you flex it.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4">
+        <span class="flex items-center justify-center w-12 h-12 rounded-full bg-sage shrink-0 text-ink">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/></svg>
+        </span>
+        <div>
+          <h3 class="font-display text-base uppercase tracking-tight">Easy 30-day returns</h3>
+          <p class="mt-1 text-sm text-ink/60">Didn't land with your in-laws? Hassle-free returns within 30 days.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4">
+        <span class="flex items-center justify-center w-12 h-12 rounded-full bg-sage shrink-0 text-ink">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13a9 9 0 0 1 18 0"/><path d="M21 13v4a2 2 0 0 1-2 2h-1v-6h3Z"/><path d="M3 13v4a2 2 0 0 0 2 2h1v-6H3Z"/></svg>
+        </span>
+        <div>
+          <h3 class="font-display text-base uppercase tracking-tight">Real human support</h3>
+          <p class="mt-1 text-sm text-ink/60">Email <a href="mailto:support@pointblanks.co" class="underline hover:text-ink">support@pointblanks.co</a> — we actually reply.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by category -->
+  <section class="relative isolate overflow-hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="relative z-10 text-center max-w-2xl mx-auto mb-12">
+      <h2 class="font-display uppercase text-3xl sm:text-4xl lg:text-5xl tracking-tight">Shop by category</h2>
+      <p class="mt-4 text-ink/60">Find your next "I can't believe they printed that" piece.</p>
+    </div>
+    <div class="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+      <a href="shop.html?cat=Tees" class="lift group rounded-2xl bg-cream-dark border border-ink/10 p-6 sm:p-8 flex flex-col items-center gap-4 text-center shadow-pop">
+        <span class="flex items-center justify-center w-14 h-14 rounded-full bg-sage text-ink group-hover:bg-ink group-hover:text-cream transition-colors">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 3 7l2 3 3-1.5V20h8V8.5L19 10l2-3-5-3c0 1.5-1.5 2.5-4 2.5S8 5.5 8 4Z"/></svg>
+        </span>
+        <span class="font-display uppercase tracking-tight text-lg">Tees</span>
+      </a>
+      <a href="shop.html?cat=Hoodies" class="lift group rounded-2xl bg-cream-dark border border-ink/10 p-6 sm:p-8 flex flex-col items-center gap-4 text-center shadow-pop">
+        <span class="flex items-center justify-center w-14 h-14 rounded-full bg-sage text-ink group-hover:bg-ink group-hover:text-cream transition-colors">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-2 0-3 1.5-3 3 0 0-4 1-5 5l2 2 2-1.5V21h8V10.5L18 12l2-2c-1-4-5-5-5-5 0-1.5-1-3-3-3Z"/><circle cx="12" cy="6" r="1" fill="currentColor"/></svg>
+        </span>
+        <span class="font-display uppercase tracking-tight text-lg">Hoodies</span>
+      </a>
+      <a href="shop.html?cat=Hats" class="lift group rounded-2xl bg-cream-dark border border-ink/10 p-6 sm:p-8 flex flex-col items-center gap-4 text-center shadow-pop">
+        <span class="flex items-center justify-center w-14 h-14 rounded-full bg-sage text-ink group-hover:bg-ink group-hover:text-cream transition-colors">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M2 13h20"/><path d="M2 13c0 1.5 1 2 2 2h2"/></svg>
+        </span>
+        <span class="font-display uppercase tracking-tight text-lg">Hats</span>
+      </a>
+      <a href="shop.html?cat=Accessories" class="lift group rounded-2xl bg-cream-dark border border-ink/10 p-6 sm:p-8 flex flex-col items-center gap-4 text-center shadow-pop">
+        <span class="flex items-center justify-center w-14 h-14 rounded-full bg-sage text-ink group-hover:bg-ink group-hover:text-cream transition-colors">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8 12 4l9 4-9 4-9-4Z"/><path d="M3 8v8l9 4 9-4V8"/><path d="M12 12v8"/></svg>
+        </span>
+        <span class="font-display uppercase tracking-tight text-lg">Accessories</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="relative overflow-hidden bg-sage grain">
+    <div class="falling-pattern falling-pattern--sage [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 text-center">
+      <h2 class="font-display uppercase text-3xl sm:text-4xl lg:text-5xl tracking-tight">Get 10% off + first dibs on new drops</h2>
+      <p class="mt-4 text-ink/70 max-w-lg mx-auto">Join the list for early access, exclusive discounts, and the occasional unhinged product idea before it goes live.</p>
+      <form class="mt-8 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="return false">
+        <label for="newsletter-email" class="sr-only">Email address</label>
+        <input id="newsletter-email" type="email" required placeholder="Enter your email" class="flex-1 rounded-full px-5 py-4 text-sm bg-cream border border-ink/10 placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-ink">
+        <button type="submit" class="inline-flex items-center justify-center rounded-full bg-ink text-cream font-bold uppercase tracking-wide text-sm px-8 py-4 shadow-pop hover:shadow-pop-lg hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-300">
+          Join
+        </button>
+      </form>
+      <p class="mt-4 text-xs text-ink/50">No spam. Just shirts your mother wouldn't approve of.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-ink text-cream grain">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <img src="assets/img/logo.png" alt="Point Blanks" class="h-14 w-auto invert mb-4">
+      <p class="text-sm text-cream/60 max-w-xs">Original humor, premium prints, built for reactions. Say it with your chest.</p>
+      <div class="mt-5 flex items-center gap-3">
+        <a href="#" aria-label="Instagram" class="flex items-center justify-center w-10 h-10 rounded-full border border-cream/20 hover:bg-cream hover:text-ink transition-colors">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" aria-label="TikTok" class="flex items-center justify-center w-10 h-10 rounded-full border border-cream/20 hover:bg-cream hover:text-ink transition-colors">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3a5 5 0 0 0 5 5"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-sm tracking-wide mb-4">Shop</h3>
+      <ul class="space-y-2.5 text-sm text-cream/70">
+        <li><a href="shop.html" class="hover:text-cream transition-colors">All Products</a></li>
+        <li><a href="shop.html#bestsellers" class="hover:text-cream transition-colors">Best Sellers</a></li>
+        <li><a href="shop.html?cat=Hoodies" class="hover:text-cream transition-colors">Hoodies</a></li>
+        <li><a href="shop.html?cat=Hats" class="hover:text-cream transition-colors">Hats</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-sm tracking-wide mb-4">Help</h3>
+      <ul class="space-y-2.5 text-sm text-cream/70">
+        <li><a href="#" class="hover:text-cream transition-colors">Shipping Policy</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">Returns &amp; Exchanges</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">FAQ</a></li>
+        <li><a href="mailto:support@pointblanks.co" class="hover:text-cream transition-colors">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-sm tracking-wide mb-4">Company</h3>
+      <ul class="space-y-2.5 text-sm text-cream/70">
+        <li><a href="about.html" class="hover:text-cream transition-colors">Our Story</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">Terms &amp; Conditions</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-cream/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/50">
+      <p>© 2026 Point Blanks. All rights reserved.</p>
+      <p>18+ humor. Read at your own risk.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/cards.js"></script>
+<script>
+  // Hero collage — scattered tee cards
+  const heroSlugs = ["securitys-security-tee", "oral-pls-tee", "not-affiliated-epstein-tee", "gambling-mentor-tee"];
+  const rotations = ["rotate-2 translate-y-2", "-rotate-3", "-rotate-1 translate-y-4", "rotate-3"];
+  const heroEl = document.getElementById("heroGrid");
+  heroEl.innerHTML = heroSlugs.map((slug, i) => {
+    const product = getProductBySlug(slug);
+    return `<div class="${rotations[i]} transition-transform duration-500 hover:rotate-0 hover:translate-y-0">${productCard(product)}</div>`;
+  }).join("");
+
+  // Best sellers grid
+  renderGrid("bestSellersGrid", PRODUCTS.slice(0, 8));
+</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

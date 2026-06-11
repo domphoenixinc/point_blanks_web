@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Point Blanks</title>
+<meta name="description" content="The story behind Point Blanks — bold, sarcastic statement apparel made for reactions.">
+<link rel="icon" href="assets/img/logo.png" type="image/png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: '#FEFAEE',
+          'cream-dark': '#F5EEDD',
+          sand: '#EAE0CB',
+          sage: '#DFECDC',
+          'sage-dark': '#C7DEC3',
+          ink: '#161513',
+        },
+        fontFamily: {
+          display: ['"Archivo Black"', 'Inter', 'sans-serif'],
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[100] focus:top-3 focus:left-3 focus:bg-ink focus:text-cream focus:px-4 focus:py-2 focus:rounded-full">Skip to content</a>
+
+<!-- Announcement bar -->
+<div class="bg-ink text-cream grain">
+  <div class="overflow-hidden">
+    <div class="marquee-track text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] py-2.5">
+      <span class="px-6 whitespace-nowrap">Free shipping on orders over $85</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">New drops every friday</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">Returns are easy, regret is forever</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">Free shipping on orders over $85</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">New drops every friday</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+      <span class="px-6 whitespace-nowrap">Returns are easy, regret is forever</span>
+      <span class="px-6 whitespace-nowrap">·</span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-ink/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+    <button id="menuBtn" class="lg:hidden flex items-center justify-center w-10 h-10 -ml-2 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" class="hidden"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-bold uppercase tracking-wide flex-1">
+      <a data-nav href="shop.html" class="text-ink/70 hover:text-ink transition-colors link-underline">Shop All</a>
+      <a data-nav href="shop.html#bestsellers" class="text-ink/70 hover:text-ink transition-colors link-underline">Best Sellers</a>
+      <a data-nav href="about.html" class="text-ink hover:text-ink transition-colors link-underline">About</a>
+    </nav>
+
+    <a href="index.html" class="flex items-center justify-center" aria-label="Point Blanks home">
+      <img src="assets/img/logo.png" alt="Point Blanks" class="h-12 sm:h-14 w-auto">
+    </a>
+
+    <div class="flex items-center justify-end gap-4 sm:gap-5 flex-1">
+      <button class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <button class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Account">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+      </button>
+      <button class="relative flex items-center justify-center w-10 h-10 rounded-full hover:bg-ink/5 active:scale-95 transition" aria-label="Cart, 0 items">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu lg:hidden hidden border-t border-ink/10 bg-cream">
+    <nav class="flex flex-col px-4 py-4 text-sm font-bold uppercase tracking-wide">
+      <a data-nav href="shop.html" class="py-3 border-b border-ink/5 text-ink/70 hover:text-ink">Shop All</a>
+      <a data-nav href="shop.html#bestsellers" class="py-3 border-b border-ink/5 text-ink/70 hover:text-ink">Best Sellers</a>
+      <a data-nav href="about.html" class="py-3 text-ink">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="relative isolate overflow-hidden max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10 lg:pt-20 lg:pb-16 text-center">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <p class="relative z-10 text-xs font-bold uppercase tracking-[0.25em] text-ink/50 mb-4">Our story</p>
+    <h1 class="relative z-10 font-display uppercase text-4xl sm:text-6xl lg:text-7xl tracking-tight leading-[0.98]">
+      We make the shirt<br> you wish you had the<br class="hidden sm:block"> guts to wear.
+    </h1>
+    <p class="relative z-10 mt-6 text-base sm:text-lg text-ink/70 max-w-2xl mx-auto leading-relaxed">
+      Point Blanks started with a simple idea: the funniest things ever said are usually the things you're not supposed to say. So we put them on shirts.
+    </p>
+  </section>
+
+  <!-- Story body -->
+  <section class="relative isolate overflow-hidden max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 lg:pb-24">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="relative z-10 space-y-6 text-base sm:text-lg text-ink/70 leading-relaxed">
+      <p>
+        Every brand says they're "different." Most of them aren't. We're the brand that got side-eyed at a family dinner, banned from a group chat, and then asked by everyone in that same group chat where they could buy the shirt.
+      </p>
+      <p>
+        We design for the person who says the quiet part loud — the designated driver who's seen too much, the friend who's "just here to look social," the guy who's definitely, 100% trying to sell you something. If you've ever sent a screenshot of a meme to ten people and thought <span class="font-display normal-case text-ink">"this needs to be on a shirt,"</span> — you're our target market. Welcome.
+      </p>
+      <p>
+        Every design starts as a dumb joke between friends. The good ones (and a worrying number of the bad ones) make it to print. We obsess over heavyweight cotton, soft-hand printing, and fits that don't fall apart after one wash — because a great punchline deserves to survive more than one wear.
+      </p>
+      <p>
+        No corporate filter. No "approved by legal." Just bold, sarcastic, occasionally inappropriate apparel — designed, printed, and shipped from the USA, for people who'd rather get a reaction than blend in.
+      </p>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="relative isolate overflow-hidden bg-cream-dark border-y border-ink/10">
+    <div class="falling-pattern falling-pattern--cream-dark [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <h2 class="font-display uppercase text-3xl sm:text-4xl tracking-tight text-center mb-12">What we stand for</h2>
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-cream border border-ink/10 p-8 shadow-pop">
+          <span class="flex items-center justify-center w-12 h-12 rounded-full bg-sage text-ink mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </span>
+          <h3 class="font-display uppercase text-lg tracking-tight">Zero filter</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">If it made the group chat go silent for a second before everyone lost it, it's getting printed.</p>
+        </div>
+        <div class="rounded-2xl bg-cream border border-ink/10 p-8 shadow-pop">
+          <span class="flex items-center justify-center w-12 h-12 rounded-full bg-sage text-ink mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <h3 class="font-display uppercase text-lg tracking-tight">Premium everything (except our humor)</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Heavyweight cotton, soft-hand prints, fits that hold up. The jokes are cheap. The shirts aren't.</p>
+        </div>
+        <div class="rounded-2xl bg-cream border border-ink/10 p-8 shadow-pop">
+          <span class="flex items-center justify-center w-12 h-12 rounded-full bg-sage text-ink mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+          </span>
+          <h3 class="font-display uppercase text-lg tracking-tight">Made in the USA</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Designed, printed, and shipped stateside — because at least one part of this operation should be responsible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="relative isolate overflow-hidden max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-center">
+    <div class="falling-pattern [mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,transparent_10%,#FEFAEE_65%)]" aria-hidden="true">
+      <div class="falling-pattern__layer"></div>
+      <div class="falling-pattern__overlay"></div>
+    </div>
+    <h2 class="relative z-10 font-display uppercase text-3xl sm:text-4xl lg:text-5xl tracking-tight">Ready to say the quiet part loud?</h2>
+    <p class="relative z-10 mt-4 text-ink/60 max-w-lg mx-auto">New designs drop every week. Get in before your friends do — and before we get a stern email about this one.</p>
+    <div class="relative z-10 mt-8">
+      <a href="shop.html" class="inline-flex items-center justify-center rounded-full bg-ink text-cream font-bold uppercase tracking-wide text-sm px-8 py-4 shadow-pop hover:shadow-pop-lg hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-300">
+        Shop the drop
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-ink text-cream grain">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <img src="assets/img/logo.png" alt="Point Blanks" class="h-14 w-auto invert mb-4">
+      <p class="text-sm text-cream/60 max-w-xs">Original humor, premium prints, built for reactions. Say it with your chest.</p>
+      <div class="mt-5 flex items-center gap-3">
+        <a href="#" aria-label="Instagram" class="flex items-center justify-center w-10 h-10 rounded-full border border-cream/20 hover:bg-cream hover:text-ink transition-colors">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" aria-label="TikTok" class="flex items-center justify-center w-10 h-10 rounded-full border border-cream/20 hover:bg-cream hover:text-ink transition-colors">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3a5 5 0 0 0 5 5"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-sm tracking-wide mb-4">Shop</h3>
+      <ul class="space-y-2.5 text-sm text-cream/70">
+        <li><a href="shop.html" class="hover:text-cream transition-colors">All Products</a></li>
+        <li><a href="shop.html#bestsellers" class="hover:text-cream transition-colors">Best Sellers</a></li>
+        <li><a href="shop.html?cat=Hoodies" class="hover:text-cream transition-colors">Hoodies</a></li>
+        <li><a href="shop.html?cat=Hats" class="hover:text-cream transition-colors">Hats</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-sm tracking-wide mb-4">Help</h3>
+      <ul class="space-y-2.5 text-sm text-cream/70">
+        <li><a href="#" class="hover:text-cream transition-colors">Shipping Policy</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">Returns &amp; Exchanges</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">FAQ</a></li>
+        <li><a href="mailto:support@pointblanks.co" class="hover:text-cream transition-colors">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-sm tracking-wide mb-4">Company</h3>
+      <ul class="space-y-2.5 text-sm text-cream/70">
+        <li><a href="about.html" class="hover:text-cream transition-colors">Our Story</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">Terms &amp; Conditions</a></li>
+        <li><a href="#" class="hover:text-cream transition-colors">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-cream/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/50">
+      <p>© 2026 Point Blanks. All rights reserved.</p>
+      <p>18+ humor. Read at your own risk.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
